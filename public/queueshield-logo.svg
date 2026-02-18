@@ -1,0 +1,34 @@
+<svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58F0FF" />
+      <stop offset="55%" stop-color="#C7FF59" />
+      <stop offset="100%" stop-color="#FF5D8F" />
+    </linearGradient>
+    <radialGradient id="core" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0%" stop-color="#141a2b" />
+      <stop offset="100%" stop-color="#05060B" />
+    </radialGradient>
+  </defs>
+  <circle cx="70" cy="70" r="64" fill="url(#core)" stroke="url(#shield)" stroke-width="4" />
+  <path
+    d="M70 22C52 22 36 26 26 32V68C26 93 43 112 70 122C97 112 114 93 114 68V32C104 26 88 22 70 22Z"
+    fill="url(#shield)"
+    opacity="0.18"
+  />
+  <path
+    d="M70 30C55 30 42 33 34 37V68C34 88 48 104 70 112C92 104 106 88 106 68V37C98 33 85 30 70 30Z"
+    fill="none"
+    stroke="url(#shield)"
+    stroke-width="3"
+  />
+  <path
+    d="M70 42C58 42 50 45 44 48V68C44 82 53 93 70 100C87 93 96 82 96 68V48C90 45 82 42 70 42Z"
+    fill="rgba(255,255,255,0.06)"
+    stroke="url(#shield)"
+    stroke-width="2"
+  />
+  <circle cx="70" cy="70" r="6" fill="#F8F8FF" />
+  <path d="M70 58V76" stroke="#F8F8FF" stroke-width="3" stroke-linecap="round" />
+  <path d="M70 82V86" stroke="#F8F8FF" stroke-width="3" stroke-linecap="round" />
+</svg>

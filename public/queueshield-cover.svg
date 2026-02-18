@@ -1,0 +1,40 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D16" />
+      <stop offset="45%" stop-color="#122036" />
+      <stop offset="100%" stop-color="#1E0B24" />
+    </linearGradient>
+    <radialGradient id="g2" cx="0.5" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#58F0FF" stop-opacity="0.6" />
+      <stop offset="55%" stop-color="#FF5D8F" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#0B0D16" stop-opacity="0.9" />
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" rx="48" fill="url(#g1)" />
+  <rect x="80" y="110" width="740" height="980" rx="36" fill="url(#g2)" stroke="#2D3B55" stroke-width="2" />
+  <g fill="#F6F7FF">
+    <text x="120" y="220" font-family="Bebas Neue, Arial, sans-serif" font-size="86" letter-spacing="4">
+      QUEUESHIELD AI
+    </text>
+    <text x="120" y="280" font-family="Syne, Arial, sans-serif" font-size="28" letter-spacing="6">
+      NATIONAL TRAFFIC ORCHESTRATION
+    </text>
+  </g>
+  <g opacity="0.8">
+    <rect x="120" y="360" width="640" height="12" rx="6" fill="#58F0FF" />
+    <rect x="120" y="400" width="520" height="10" rx="5" fill="#C7FF59" />
+    <rect x="120" y="436" width="420" height="10" rx="5" fill="#FF5D8F" />
+  </g>
+  <g fill="#B7C3DD" font-family="Syne, Arial, sans-serif" font-size="20" letter-spacing="3">
+    <text x="120" y="520">PREDICT. QUEUE. DEFEND.</text>
+    <text x="120" y="560">AI SURGE ENGINE</text>
+    <text x="120" y="600">ETHICAL ACCESS</text>
+    <text x="120" y="640">SELF-HEALING INFRA</text>
+  </g>
+  <circle cx="690" cy="910" r="110" fill="#0B0D16" stroke="#58F0FF" stroke-width="2" opacity="0.8" />
+  <circle cx="690" cy="910" r="70" fill="#1A1F2E" stroke="#FF5D8F" stroke-width="2" opacity="0.8" />
+  <text x="610" y="920" font-family="Bebas Neue, Arial, sans-serif" font-size="40" fill="#F6F7FF">
+    2026
+  </text>
+</svg>
